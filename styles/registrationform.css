@@ -1,0 +1,65 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    background-image: url("../images/formbkgimage.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+p, h1 {
+    margin: 10px 0;
+}
+
+div#container{
+    margin:auto;
+    width: 800px;
+    background-color: rgb(2, 2, 44);
+    color: white;
+    padding: 15px 20px;
+}
+input[type=text],input[type=number],
+input[type=email],button[type=submit],
+textarea,select {
+    margin-bottom: 15px;
+    margin-top: 3px;
+    display: block;
+    border: none;
+    border-radius: 2px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 18px;
+    font-size: 20px;
+    transition: border 0.5;
+}
+
+input[type=checkbox],
+input[type=radio], textarea {
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+textarea {
+    margin-bottom: 20px;
+    height: 120px;
+    padding: 10px -5px;
+    resize: none;
+}
+
+button[type=submit] {
+    background-color: rgb(11, 128, 0);
+    color: white;
+    transition: background-color 0.5s;
+}
+#submit:hover {
+    cursor: pointer;
+    background-color: rgba(11, 128, 0, 0.8);
+}
+#submit:active {
+    background-color: rgba(11, 128, 0, 0.4);
+}
+textarea:focus, select:focus, input:focus {
+    border: 2px solid rgb(219, 35, 35);
+    outline: none;
+    border-radius: 4px;
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Practice 1</title>
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles/registrationform.css">
+    </head>
+    <body>
+        <div id="container">
+            <header>
+                <h1 id="title">
+                    Academic registration Form
+                  </h1>
+                  <p id="description">
+                    this is a registration form for <b>christian</b> academy
+                  </p>   
+            </header>
+            <div>
+                <form action="???" method="post">
+                    <div>
+                        <label for="name" id="name-label" class="static-p">Name</label>
+                        <input type="text" id="name" name="name" 
+                            placeholder="Enter your name" required
+                        >
+                    </div>
+                    <div>
+                        <label for="email" id="email-label" class="static-p">Email</label>
+                        <input type="email" id="email" name="email" 
+                            placeholder="Enter your Email" required
+                        >
+                    </div>
+                    <div>
+                        <label for="age" id="age-label" class="static-p">Age &#40;optional&#41;</label>
+                        <input type="number" id="age" name="age" min="10" max="90">
+                    </div> 
+                    <div>
+                        <p>Choose your country</p>
+                        <select id="dropdown" required>
+                        <option disabled="" selected="" value="">Select your country</option>
+                        <option value="usa">USA</option>
+                        <option value="canada">Canada</option>
+                        <option value="drc">DRcongo</option>
+                        </select>
+                    </div>
+                    <div class="lay">
+                        <p>choose your gender?</P>
+                            <div>
+                                <label for="male">
+                                    <input type="radio" name="gender" value="male" 
+                                    id="male" checked>
+                                    Male
+                                </label>
+                            </div>
+                            <div>
+                                <label for="female">
+                                    <input type="radio" name="gender" value="Female" 
+                                        id="female" checked>
+                                    Female
+                                </label>
+                            </div>
+                    </div>
+                    <div>
+                        <p>What is your major?</p>
+                        <select id="major" name="major" required>
+                        <option disabled selected value>Select your major</option>
+                        <option value="computer">Computer science</option>
+                        <option value="electronique">Electronics</option>
+                        <option value="electricity">Electricity</option>
+                        </select>
+                    </div>
+                    <div class="lay">
+                        <p>Why do you apply?</p>
+                        <div>
+                            <label for="job">
+                                <input type="checkbox" name="job" id="job">
+                                To get a job
+                            </label>
+                        </div>
+                        <div>
+                            <label for="improve">
+                                <input type="checkbox" id="improve" name="improve">
+                                To improve your skills
+                            </label>
+                        </div>
+                        <div>
+                            <label for="knowledge">
+                                <input type="checkbox" id="knowledge" name="knowledge">
+                                To get the knowledge
+                            </label>
+                        </div>
+                        <div>
+                            <label for="hobby">
+                                <input type="checkbox" id="hobby" name="hoby">
+                                For hobby
+                            </label>
+                        </div>  
+                    </div>
+                    <div>
+                        <p>Any comments or sugguestions?</p>
+                        <textarea id="comment" name="comment" 
+                            placeholder="comment goes here...">
+                        </textarea>
+                    </div>
+                    <div>
+                        <button type="submit" id="submit" value="Submit">
+                            Submit
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </body>
+</html>
